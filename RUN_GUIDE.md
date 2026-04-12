@@ -1,5 +1,15 @@
 # Interview Practice App Run Guide
 
+## 0) Quick Start On Another PC
+```bash
+git clone <REPO_URL>
+cd interview-practice-app
+cp .env.example .env.local
+# edit .env.local and set GEMINI_API_KEY or OPENAI_API_KEY
+set -a && source .env.local && set +a
+./gradlew bootRun
+```
+
 ## 1) Requirements
 - JDK 21
 - Git

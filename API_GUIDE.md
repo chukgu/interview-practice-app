@@ -1,5 +1,15 @@
 # Technical Interview Practice App API Guide
 
+## Quick Start On Another PC
+For the minimum run steps on a new machine:
+1. Clone and enter project.
+2. Create `.env.local` from `.env.example`.
+3. Set `GEMINI_API_KEY` or `OPENAI_API_KEY`.
+4. Load env vars in terminal.
+5. Run `./gradlew bootRun`.
+
+Detailed guide: `RUN_GUIDE.md`
+
 ## Interview Question Set
 The app seeds senior-level follow-up question trees on first startup for these topics:
 - Java
