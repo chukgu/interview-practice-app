@@ -35,6 +35,6 @@ interview:
     model: gpt-4.1-mini
     base-url: https://api.openai.com/v1/responses
   gemini:
-    api-key: ${GEMINI_API_KEY:}
+    api-key: "AIzaSyALneZcWM4epbY6uDbwRbsYRMwNbqIJH58"
     model: gemini-2.5-flash
     base-url: https://generativelanguage.googleapis.com/v1beta/models

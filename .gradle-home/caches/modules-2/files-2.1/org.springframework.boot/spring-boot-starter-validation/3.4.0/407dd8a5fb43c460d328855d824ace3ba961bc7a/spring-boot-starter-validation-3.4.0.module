@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-validation",
+    "version": "3.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.apache.tomcat.embed",
+          "module": "tomcat-embed-el",
+          "version": {
+            "requires": "10.1.33"
+          }
+        },
+        {
+          "group": "org.hibernate.validator",
+          "module": "hibernate-validator",
+          "version": {
+            "requires": "8.0.1.Final"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-validation-3.4.0.jar",
+          "url": "spring-boot-starter-validation-3.4.0.jar",
+          "size": 4765,
+          "sha512": "85fa30f8c374e2a02d8de9012503d3e5c890e9ff761e145f3938a25936aa041d85f5aa015f4f3574e1747d2c8ca2b73c4ad298d12e9e83e20c8bbed47a99a2ee",
+          "sha256": "721d94b5b5967e8ce4e578ebe2aac4bfa03f718df2e14b521016377c445927d4",
+          "sha1": "580aad0cdaf9d9f862e9703a612db95846055843",
+          "md5": "09660a76869ddd8ba57eaa95fc680ec7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.apache.tomcat.embed",
+          "module": "tomcat-embed-el",
+          "version": {
+            "requires": "10.1.33"
+          }
+        },
+        {
+          "group": "org.hibernate.validator",
+          "module": "hibernate-validator",
+          "version": {
+            "requires": "8.0.1.Final"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-validation-3.4.0.jar",
+          "url": "spring-boot-starter-validation-3.4.0.jar",
+          "size": 4765,
+          "sha512": "85fa30f8c374e2a02d8de9012503d3e5c890e9ff761e145f3938a25936aa041d85f5aa015f4f3574e1747d2c8ca2b73c4ad298d12e9e83e20c8bbed47a99a2ee",
+          "sha256": "721d94b5b5967e8ce4e578ebe2aac4bfa03f718df2e14b521016377c445927d4",
+          "sha1": "580aad0cdaf9d9f862e9703a612db95846055843",
+          "md5": "09660a76869ddd8ba57eaa95fc680ec7"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-validation-3.4.0-javadoc.jar",
+          "url": "spring-boot-starter-validation-3.4.0-javadoc.jar",
+          "size": 4765,
+          "sha512": "685835f517edc5edd971425e3549b724a46b56d50b70960fa628f3fc5247159983922620a1f0a5318a65cf3e6e3ace2b3bb5a0b17c20fa3ebb488be6ff09dbb1",
+          "sha256": "664698bf28f82ec78c4ee9d4c84b67527bd211eb9bae078f439ca7f429a9c33f",
+          "sha1": "fcce7d9f6c2409d885b08683cacb4f19506dbc72",
+          "md5": "e5ebebdc5892d5052308063cdb03993b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-validation-3.4.0-sources.jar",
+          "url": "spring-boot-starter-validation-3.4.0-sources.jar",
+          "size": 4765,
+          "sha512": "685835f517edc5edd971425e3549b724a46b56d50b70960fa628f3fc5247159983922620a1f0a5318a65cf3e6e3ace2b3bb5a0b17c20fa3ebb488be6ff09dbb1",
+          "sha256": "664698bf28f82ec78c4ee9d4c84b67527bd211eb9bae078f439ca7f429a9c33f",
+          "sha1": "fcce7d9f6c2409d885b08683cacb4f19506dbc72",
+          "md5": "e5ebebdc5892d5052308063cdb03993b"
+        }
+      ]
+    }
+  ]
+}

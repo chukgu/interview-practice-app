@@ -1,0 +1,174 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-data-jpa",
+    "version": "3.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jdbc",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.hibernate.orm",
+          "module": "hibernate-core",
+          "version": {
+            "requires": "6.6.2.Final"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-jpa",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aspects",
+          "version": {
+            "requires": "6.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-data-jpa-3.4.0.jar",
+          "url": "spring-boot-starter-data-jpa-3.4.0.jar",
+          "size": 4760,
+          "sha512": "55420a47c2bd7a2fcbdee24cfcee452724e2e4619c0a245da489969944e3d109934a1373c213c3ad6215918aa4bc100c9ae9dfbf4eeb53d65f2e4dd0bf7927b9",
+          "sha256": "4cd8a0432236102d655430101c7f639d33e123dc05ac96fa9bcfb56e512d017f",
+          "sha1": "c6e24cab029e2b2ef36c4a5a5b1a82dbaa9d18c0",
+          "md5": "548ed2f4d77f7cbd4e902bd859aab982"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jdbc",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.hibernate.orm",
+          "module": "hibernate-core",
+          "version": {
+            "requires": "6.6.2.Final"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-jpa",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aspects",
+          "version": {
+            "requires": "6.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-data-jpa-3.4.0.jar",
+          "url": "spring-boot-starter-data-jpa-3.4.0.jar",
+          "size": 4760,
+          "sha512": "55420a47c2bd7a2fcbdee24cfcee452724e2e4619c0a245da489969944e3d109934a1373c213c3ad6215918aa4bc100c9ae9dfbf4eeb53d65f2e4dd0bf7927b9",
+          "sha256": "4cd8a0432236102d655430101c7f639d33e123dc05ac96fa9bcfb56e512d017f",
+          "sha1": "c6e24cab029e2b2ef36c4a5a5b1a82dbaa9d18c0",
+          "md5": "548ed2f4d77f7cbd4e902bd859aab982"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-data-jpa-3.4.0-javadoc.jar",
+          "url": "spring-boot-starter-data-jpa-3.4.0-javadoc.jar",
+          "size": 4760,
+          "sha512": "55420a47c2bd7a2fcbdee24cfcee452724e2e4619c0a245da489969944e3d109934a1373c213c3ad6215918aa4bc100c9ae9dfbf4eeb53d65f2e4dd0bf7927b9",
+          "sha256": "4cd8a0432236102d655430101c7f639d33e123dc05ac96fa9bcfb56e512d017f",
+          "sha1": "c6e24cab029e2b2ef36c4a5a5b1a82dbaa9d18c0",
+          "md5": "548ed2f4d77f7cbd4e902bd859aab982"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-data-jpa-3.4.0-sources.jar",
+          "url": "spring-boot-starter-data-jpa-3.4.0-sources.jar",
+          "size": 4760,
+          "sha512": "55420a47c2bd7a2fcbdee24cfcee452724e2e4619c0a245da489969944e3d109934a1373c213c3ad6215918aa4bc100c9ae9dfbf4eeb53d65f2e4dd0bf7927b9",
+          "sha256": "4cd8a0432236102d655430101c7f639d33e123dc05ac96fa9bcfb56e512d017f",
+          "sha1": "c6e24cab029e2b2ef36c4a5a5b1a82dbaa9d18c0",
+          "md5": "548ed2f4d77f7cbd4e902bd859aab982"
+        }
+      ]
+    }
+  ]
+}

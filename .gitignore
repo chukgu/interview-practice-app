@@ -25,4 +25,4 @@ Thumbs.db
 *.zip
 
 # Local database
-data/*.db
+# data/*.db

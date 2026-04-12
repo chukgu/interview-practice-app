@@ -15,6 +15,10 @@ public class QuestionDataInitializer {
 
     @PostConstruct
     public void init() {
+        if (questionRepository.count() > 0) {
+            return;
+        }
+
         seedJavaQuestions();
         seedSpringQuestions();
         seedSpringBootQuestions();
@@ -246,6 +250,190 @@ public class QuestionDataInitializer {
                 "6명의 동료 개발자와 협업하며 PL로서 기술적 견해 차이가 발생했을 때, 이를 조율하고 하나의 방향(무결성 설계)으로 이끈 구체적인 사례가 있나요?",
                 "협업, 기술적 견해 차이, 조율, 무결성 설계"
         );
+
+        Question q14 = saveRootQuestion(
+                "자기소개",
+                1,
+                "결제/청구 시스템 고도화 및 간편결제 개발에서 배치 성능을 60분에서 20분으로 66% 개선하셨는데, 단순 쿼리 튜닝이었나요? 아니면 데이터 처리 방식(Paging, Chunk size 조절)이나 DB 파티셔닝 같은 구조적 변화도 있었나요?",
+                "배치 성능 개선, 쿼리 튜닝, 페이징, 청크, 파티셔닝"
+        );
+        setBestAnswer(q14, "답변을 작성해주세요");
+
+        Question q15 = saveRootQuestion(
+                "자기소개",
+                1,
+                "여러 간편결제(네이버, 라인 등) I/F를 설계할 때, 서로 다른 결제사 프로토콜을 공통화하기 위해 어떤 디자인 패턴(예: Strategy Pattern)을 적용하셨고 결제 실패 시 보상 트랜잭션은 어떻게 처리하셨나요?",
+                "간편결제, 인터페이스, 전략 패턴, 프로토콜 공통화, 보상 트랜잭션"
+        );
+        setBestAnswer(q15, "답변을 작성해주세요");
+
+        Question q16 = saveRootQuestion(
+                "자기소개",
+                1,
+                "국내선 탑승 관리 시스템에서 기존 Socket 통신을 MQ 방식으로 전환한 결정적 계기는 무엇이었나요? (메시지 유실 방지, 비동기 처리, 확장성 중 핵심 가치)",
+                "소켓, MQ, 메시지 유실 방지, 비동기 처리, 확장성"
+        );
+        setBestAnswer(q16, "답변을 작성해주세요");
+
+        Question q17 = saveRootQuestion(
+                "자기소개",
+                1,
+                "김포공항공사와 실시간 인터페이스 개발 시, 외부 기관 통신 장애가 발생했을 때 연쇄 장애(Cascading Failure)를 막기 위해 서킷 브레이커나 재시도 전략을 어떻게 적용하셨나요?",
+                "실시간 인터페이스, 통신 장애, 연쇄 장애, 서킷 브레이커, 재시도"
+        );
+        setBestAnswer(q17, "답변을 작성해주세요");
+
+        Question q18 = saveRootQuestion(
+                "자기소개",
+                1,
+                "온라인 기내면세 프로젝트에서 운항 정보 연동 기반 실시간 재고 관리를 구현할 때, 이착륙에 따른 동기화 지연 문제를 캐싱 전략이나 동시성 제어로 어떻게 해결하셨나요?",
+                "기내면세, 실시간 재고, 동기화 지연, 캐싱, 동시성 제어"
+        );
+        setBestAnswer(q18, "답변을 작성해주세요");
+
+        Question q19 = saveRootQuestion(
+                "자기소개",
+                1,
+                "면세점 아키텍처 설계 시 가장 중요하게 본 도메인 모델은 무엇이었고, 회계 처리 프로그램 개발에서 데이터 정합성을 어떤 방식으로 검증하셨나요?",
+                "면세점 아키텍처, 도메인 모델, 회계 처리, 데이터 정합성 검증"
+        );
+        setBestAnswer(q19, "답변을 작성해주세요");
+
+        Question q20 = saveRootQuestion(
+                "자기소개",
+                1,
+                "TwayAirService 임직원 우대항공권 웹앱에서 자회사별로 다른 우대 정책을 코드 레벨에서 어떻게 유연하게 관리하셨나요? (정책 엔진 분리, 룰 엔진 도입 여부 포함)",
+                "우대 정책, 정책 엔진, 룰 엔진, 유연한 설계"
+        );
+        setBestAnswer(q20, "답변을 작성해주세요");
+
+        Question q21 = saveRootQuestion(
+                "자기소개",
+                1,
+                "신규 결제 방식 추가 시, 기존 항공권 예약 로직과의 결합도를 낮추기 위해 어떤 설계적 노력을 하셨나요?",
+                "신규 결제 방식, 결합도, 예약 로직 분리, 설계"
+        );
+        setBestAnswer(q21, "답변을 작성해주세요");
+
+        Question q22 = saveRootQuestion(
+                "자기소개",
+                1,
+                "안성CDC 자동화 물류 시스템 구축에서 WCS Simulator를 구현할 때, 실제 설비(PLC 등)의 물리적 지연과 네트워크 지연을 시뮬레이터에 어떻게 수치화해 반영하셨나요?",
+                "안성CDC, WCS Simulator, PLC, 물리적 지연, 네트워크 지연, 수치화"
+        );
+        setBestAnswer(q22, "답변을 작성해주세요");
+
+        Question q23 = saveRootQuestion(
+                "자기소개",
+                1,
+                "안성CDC 프로젝트에서 '주요 로직 오류 0%'를 달성하기 위해, 개발 리더로서 팀원들에게 강조한 코드 리뷰 원칙과 단위 테스트 범위는 어느 정도였나요?",
+                "코드 리뷰 원칙, 단위 테스트 범위, 주요 로직 오류 0%, 개발 리더"
+        );
+        setBestAnswer(q23, "답변을 작성해주세요");
+
+        Question q24 = saveRootQuestion(
+                "자기소개",
+                1,
+                "안성CDC 프로젝트에서 WMS와 WCS 간 인터페이스 설계 시, 메시지 중복 수신이나 처리 순서 역전 문제를 방지하기 위해 어떤 멱등성 보장 메커니즘을 사용하셨나요?",
+                "WMS, WCS, 인터페이스, 메시지 중복, 순서 역전, 멱등성"
+        );
+        setBestAnswer(q24, "답변을 작성해주세요");
+
+        Question q25 = saveRootQuestion(
+                "자기소개",
+                1,
+                "웰푸드 역순출고통제연계 프로젝트에서 서로 다른 WMS 시스템 간 데이터 동기화를 구축할 때, 마스터 데이터의 기준(SSOT)은 어디에 두고 데이터 충돌 시 우선순위는 어떻게 결정하셨나요?",
+                "웰푸드, 역순출고통제연계, WMS 동기화, SSOT, 데이터 충돌, 우선순위"
+        );
+        setBestAnswer(q25, "답변을 작성해주세요");
+
+        Question q26 = saveRootQuestion(
+                "자기소개",
+                1,
+                "웰푸드 역순출고통제연계 프로젝트에서 역순출고 도메인의 복잡한 취소/반품 로직을 처리하기 위한 상태 머신(State Machine) 설계 시 가장 고민했던 부분은 무엇이었나요?",
+                "역순출고, 취소, 반품, 상태 머신, 도메인 설계"
+        );
+        setBestAnswer(q26, "답변을 작성해주세요");
+
+        Question q27 = saveRootQuestion(
+                "자기소개",
+                1,
+                "웰푸드 역순출고통제연계 프로젝트에서 여러 센터의 I/F를 통합 관리하면서 성능 병목이 있었다면, 어떤 방식으로 모니터링하고 해결하셨나요?",
+                "I/F 통합, 성능 병목, 모니터링, 성능 해결"
+        );
+        setBestAnswer(q27, "답변을 작성해주세요");
+
+        Question q28 = saveRootQuestion(
+                "자기소개",
+                1,
+                "제과/푸드 통합 법인 및 광명 자동화 구축에서 기존 광명의 WCS 로직을 역분석할 때 가장 큰 장애물은 무엇이었고, 분석 결과를 WMS 설계에 어떻게 반영해 오픈 위기를 극복하셨나요?",
+                "광명 자동화, WCS 역분석, 장애물, WMS 설계 반영, 오픈 위기"
+        );
+        setBestAnswer(q28, "답변을 작성해주세요");
+
+        Question q29 = saveRootQuestion(
+                "자기소개",
+                1,
+                "제과/푸드 통합 법인 및 광명 자동화 구축에서 PDA 전체 설계 시, 현장 작업자 편의성과 네트워크 음영 지역 데이터 유실 방지를 위해 어떤 오프라인 처리 전략을 사용하셨나요?",
+                "PDA 설계, 작업자 편의성, 네트워크 음영, 데이터 유실 방지, 오프라인 처리"
+        );
+        setBestAnswer(q29, "답변을 작성해주세요");
+
+        Question q30 = saveRootQuestion(
+                "자기소개",
+                1,
+                "제과/푸드 통합 법인 및 광명 자동화 구축에서 본인 R&R을 넘어 프로젝트를 주도할 때, 팀 내 갈등이나 리소스 부족 문제를 어떤 리더십으로 해결하셨나요?",
+                "R&R 확장, 프로젝트 주도, 팀 갈등, 리소스 부족, 리더십"
+        );
+        setBestAnswer(q30, "답변을 작성해주세요");
+
+        Question q31 = saveRootQuestion(
+                "자기소개",
+                1,
+                "영남/칠성 자동화 시스템 구축에서 PDA 개발 시 실제 작업자의 동선을 줄이기 위해 알고리즘적으로 반영한 부분이 있었나요?",
+                "영남, 칠성, 자동화, PDA, 작업 동선 최적화, 알고리즘"
+        );
+        setBestAnswer(q31, "답변을 작성해주세요");
+
+        Question q32 = saveRootQuestion(
+                "자기소개",
+                1,
+                "영남/칠성 자동화 시스템 구축에서 자동화 설비 연동으로 발생하는 대량 트랜잭션의 DB 부담을 줄이기 위해 어떤 쿼리 최적화나 인덱스 전략을 사용하셨나요?",
+                "자동화 설비 연동, 대량 트랜잭션, DB 부담, 쿼리 최적화, 인덱스"
+        );
+        setBestAnswer(q32, "답변을 작성해주세요");
+
+        Question q33 = saveRootQuestion(
+                "자기소개",
+                1,
+                "영남/칠성 자동화 시스템 구축에서 PE(Project Engineer)로서 현장 돌발 상황(설비 오작동 등)에 대응하며 WMS 로직을 수정한 경험이 있다면 무엇인가요?",
+                "PE, 현장 돌발 상황, 설비 오작동, WMS 로직 수정"
+        );
+        setBestAnswer(q33, "답변을 작성해주세요");
+
+        Question q34 = saveRootQuestion(
+                "자기소개",
+                1,
+                "설비제어플랫폼 모니터링 서비스 개발에서 WMS, WCS, SAP 인터페이스 모니터링 시 데이터 흐름(Tracing)을 한눈에 파악하기 위해 대시보드를 어떤 지표 중심으로 구성하셨나요?",
+                "설비제어플랫폼, 모니터링, Tracing, 대시보드 지표, WMS WCS SAP"
+        );
+        setBestAnswer(q34, "답변을 작성해주세요");
+
+        Question q35 = saveRootQuestion(
+                "자기소개",
+                1,
+                "설비제어플랫폼 모니터링 서비스 개발에서 실시간 모니터링 데이터 수집 시 시스템 성능 부하를 줄이기 위해 Pull/Push 중 어떤 방식을 선택했고 그 이유는 무엇이었나요?",
+                "실시간 모니터링, 데이터 수집, 시스템 부하, Pull, Push"
+        );
+        setBestAnswer(q35, "답변을 작성해주세요");
+
+        Question q36 = saveRootQuestion(
+                "자기소개",
+                1,
+                "설비제어플랫폼 모니터링 서비스 개발에서 SAP 인터페이스 설계 시 ERP 데이터 규격 차이를 해결하기 위해 어떤 어댑터 구조를 활용하셨나요?",
+                "SAP 인터페이스, ERP 데이터 규격, 어댑터 구조, 인터페이스 설계"
+        );
+        setBestAnswer(q36, "답변을 작성해주세요");
     }
 
     private void seedJavaQuestions() {

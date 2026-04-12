@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let currentQuestionId = null;
     let allQuestions = [];
     let askedQuestionIds = new Set();
-    let currentInterviewTrack = 'tech';
+    let currentInterviewTrack = 'intro';
     const SELF_INTRO_TOPIC = '자기소개';
     const debouncedApplyQuestionFilters = debounce(applyQuestionFilters, 200);
 
@@ -809,7 +809,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function appendBestAnswer(bestAnswerText, topic) {
         const div = document.createElement('div');
         div.className = 'message candidate best-answer-message';
-        const editable = isSelfIntroTopic(topic || '') && currentQuestionId != null;
+        const editable = currentQuestionId != null;
         if (editable) {
             div.classList.add('editable-best-answer');
         }

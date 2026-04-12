@@ -1,0 +1,136 @@
+<!DOCTYPE column>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senior Backend Engineer Interview prep</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css?v=20260329-1">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Tech Interview</h2>
+                <span class="badge level-badge">8 YoE</span>
+            </div>
+            <div class="sidebar-content">
+                <div class="setup-section" id="setupSection">
+                    <label for="candidateName">Candidate Name</label>
+                    <input type="text" id="candidateName" placeholder="Enter your name" value="Developer">
+                    <button id="startBtn" class="primary-btn">Start Interview Session</button>
+                    <!-- Settings -->
+                    <div class="settings-hint">
+                        <small>Settings like OpenAI integration are managed through backend properties.</small>
+                    </div>
+                </div>
+                
+                <div class="session-info hidden" id="sessionInfo">
+                    <h3>Session Active</h3>
+                    <div class="info-row">
+                        <span>Candidate:</span>
+                        <strong id="displayCandidateName"></strong>
+                    </div>
+                    <div class="info-row">
+                        <span>Session ID:</span>
+                        <strong id="displaySessionId"></strong>
+                    </div>
+                    <button id="endBtn" class="secondary-btn margin-top-sm">End Session</button>
+                </div>
+
+                <div class="interview-track-selector" id="interviewTrackSelector">
+                    <h3>면접 유형</h3>
+                    <div class="track-toggle">
+                        <button id="trackIntroBtn" class="track-btn active" type="button">자기소개</button>
+                        <button id="trackTechBtn" class="track-btn" type="button">기술면접</button>
+                    </div>
+                </div>
+
+                <div class="question-manager">
+                    <div class="manager-header">
+                        <h3>질문 관리</h3>
+                        <button id="refreshQuestionListBtn" class="text-btn" type="button">새로고침</button>
+                    </div>
+                    <div class="manager-filters">
+                        <select id="questionTopicFilter" class="manager-control">
+                            <option value="">전체 토픽</option>
+                        </select>
+                        <select id="questionLevelFilter" class="manager-control">
+                            <option value="">전체 난이도</option>
+                            <option value="1">Lv 1</option>
+                            <option value="2">Lv 2</option>
+                            <option value="3">Lv 3</option>
+                        </select>
+                        <input id="questionKeywordFilter" class="manager-control" type="text" placeholder="질문 키워드 검색">
+                        <button id="clearQuestionFilterBtn" class="text-btn" type="button">초기화</button>
+                    </div>
+                    <div id="questionListMeta" class="manager-meta">불필요한 질문을 목록에서 바로 삭제할 수 있습니다.</div>
+                    <div id="questionListContainer" class="question-list"></div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-area">
+            <header class="chat-header">
+                <div class="header-title">
+                    <h1>Interview Room</h1>
+                    <p class="subtitle" id="chatSubtitle">Set your name and click Start to begin.</p>
+                </div>
+            </header>
+
+            <div class="chat-history" id="chatHistory">
+                <!-- Messages will appear here dynamically -->
+                <div class="welcome-message">
+                    <div class="icon">👋</div>
+                    <h2>Welcome to the Senior Backend Interview</h2>
+                    <p>This session will test your knowledge on distributed systems, databases, JVM internals, and architecture. Follow-up questions will dynamically adjust based on your answer quality.</p>
+                </div>
+            </div>
+
+            <div class="chat-input-container hidden" id="chatInputContainer">
+                <div class="input-wrapper hidden" id="answerInputWrapper">
+                    <textarea id="answerInput" placeholder="Type your answer here... Explain your reasoning clearly." rows="3"></textarea>
+                    <button id="submitAnswerBtn" class="send-btn" disabled>
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2.01 21L23 12L2.01 3L2 10L17 12L2 14L2.01 21Z" fill="currentColor"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="input-footer">
+                    <div class="footer-left">
+                        <span>질문이 나오면 Best 답변이 자동으로 표시됩니다.</span>
+                        <label class="keep-level-toggle">
+                            <span>다음 질문 레벨</span>
+                            <select id="nextQuestionLevel">
+                                <option value="1" selected>Lv 1</option>
+                                <option value="2">Lv 2</option>
+                                <option value="3">Lv 3</option>
+                            </select>
+                        </label>
+                    </div>
+                    <div class="footer-actions">
+                        <button id="nextQuestionBtn" class="text-btn" type="button">다음 질문</button>
+                        <button id="showBestAnswerBtn" class="text-btn" type="button">답변 확인</button>
+                        <button id="regenerateBestAnswerBtn" class="text-btn warning" type="button">답변 재생성</button>
+                        <button id="showAnswerGuideBtn" class="text-btn" type="button">답변 가이드 확인</button>
+                        <button id="deleteQuestionBtn" class="text-btn danger" type="button">질문 삭제</button>
+                        <button id="switchCategoryBtn" class="text-btn" type="button">다른 카테고리 질문 받기</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="loading-overlay hidden" id="loadingOverlay">
+                <div class="spinner"></div>
+                <p>Generating response...</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals or Toasts for global messages -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="/js/app.js?v=20260331-1"></script>
+</body>
+</html>
